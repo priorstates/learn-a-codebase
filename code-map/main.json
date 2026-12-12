@@ -1,0 +1,3 @@
+{
+  "hide": ["indexer", "v4-proto-js", "v4-proto-py", "v4-proto-rs"]
+}

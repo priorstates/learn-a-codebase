@@ -58,6 +58,7 @@ the two apps and the space's layout.
 |---|---|
 | `studio-space.json` | The space: its name, groups and drawing |
 | `studio-code.json` | The code repositories the space reads, and where they sit next to it |
+| `code-map/main.json` | What the drawing shows of v4-chain: the chain itself, without the indexer service and the generated client libraries |
 | `apps/match-engine-code/` | The matching-engine reader: its pages (`js/`), the code reader (`main.py`), click-through checks (`checks/`) |
 | `apps/rfq-code/` | The RFQ reader, made the same way |
 | `NOTES.md` | The space's notes |
