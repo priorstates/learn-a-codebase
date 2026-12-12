@@ -13,6 +13,8 @@ code, made by asking an AI one question at a time:
 The apps read the code from your own copy of each repository, live and read only. Nothing from those repositories is
 copied here.
 
+**Slides:** [how this space was made in Studio, ask by ask](slides/learn-a-codebase.pdf) (16 pages, PDF).
+
 ## Open it in Studio
 
 1. Install Studio from [priorstates.com](https://priorstates.com/hub.html) (free, for macOS, Windows and Linux).
@@ -59,6 +61,7 @@ the two apps and the space's layout.
 | `apps/match-engine-code/` | The matching-engine reader: its pages (`js/`), the code reader (`main.py`), click-through checks (`checks/`) |
 | `apps/rfq-code/` | The RFQ reader, made the same way |
 | `NOTES.md` | The space's notes |
+| `slides/` | The slides: how the space was made, with real screenshots |
 
 ## License
 
