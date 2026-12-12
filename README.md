@@ -13,6 +13,8 @@ code, made by asking an AI one question at a time:
 The apps read the code from your own copy of each repository, live and read only. Nothing from those repositories is
 copied here.
 
+**Try it in your browser:** [code.try.priorstates.com](https://code.try.priorstates.com/), a recording of this space in a real Studio. Click any function name to read its code. Nothing to install, and nothing you do is saved.
+
 **Slides:** [how this space was made in Studio, ask by ask](slides/learn-a-codebase.pdf) (16 pages, PDF).
 
 ## Open it in Studio
