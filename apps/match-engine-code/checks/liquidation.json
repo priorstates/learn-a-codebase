@@ -1,0 +1,51 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "Liquidation"
+    },
+    {
+      "do": "expect",
+      "text": "How an account is liquidated"
+    },
+    {
+      "do": "expect",
+      "text": "Fillable price"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "click",
+      "on": "GetFillablePrice"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/clob/keeper/liquidations.go"
+    },
+    {
+      "do": "click",
+      "on": "Liquidation"
+    },
+    {
+      "do": "click",
+      "on": "RunLiquidationDaemonTaskLoop"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/daemons/liquidation/client/sub_task_runner.go"
+    },
+    {
+      "do": "click",
+      "on": "Liquidation"
+    },
+    {
+      "do": "click",
+      "on": "TransferInsuranceFundPayments"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/subaccounts/keeper/transfer.go"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "canvas": {
+    "frames": [
+      {"color":"#5b8def","gid":"g6625ebb6","h":170,"name":"Matching engine","w":220,"x":0,"y":0},
+      {"color":"#e0883a","gid":"gf38986a3","h":170,"name":"RFQ","w":220,"x":280,"y":0},
+      {"color":"#f2a33a","gid":"code-repos","h":170,"name":"📁 Code","w":304,"x":0,"y":363}
+    ],
+    "holders": [],
+    "lay": 2,
+    "links": [],
+    "notes": [
+      {"gid":"g6625ebb6","id":"54c997ff","text":"Order book trading: reads v4-chain's protocol/x/clob live, read only.","w":220,"x":0,"y":186},
+      {"gid":"gf38986a3","id":"e81cad2d","text":"Quote trading: reads 0x-protocol's zero-ex contracts and protocol-utils live, read only. Opens on the guide to an RFQ trade.","w":220,"x":280,"y":186}
+    ],
+    "pos": {
+      "code:repo:": {"x":20,"y":417},
+      "code:repo:0x-protocol": {"x":164,"y":417},
+      "match-engine-code": {"x":20,"y":54},
+      "rfq-code": {"x":300,"y":54}
+    }
+  },
+  "groups": [
+    {"id":"g6625ebb6","ids":["match-engine-code"],"name":"Matching engine"},
+    {"id":"gf38986a3","ids":["rfq-code"],"name":"RFQ"}
+  ],
+  "hidden": [],
+  "icon": "📚",
+  "name": "Exchange code",
+  "removed": []
+}

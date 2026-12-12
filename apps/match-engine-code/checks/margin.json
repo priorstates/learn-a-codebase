@@ -1,0 +1,53 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "Margin"
+    },
+    {
+      "do": "expect",
+      "text": "How margin is checked"
+    },
+    {
+      "do": "expect",
+      "text": "can be liquidated"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "click",
+      "on": "IsValidStateTransitionForUndercollateralizedSubaccount"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/subaccounts/lib/updates.go"
+    },
+    {
+      "do": "click",
+      "on": "Margin"
+    },
+    {
+      "do": "click",
+      "on": "GetAdjustedInitialMarginPpm"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/perpetuals/types/liquidity_tier.go"
+    },
+    {
+      "do": "click",
+      "on": "Margin"
+    },
+    {
+      "do": "click",
+      "on": "IsInitialCollateralized"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/lib/margin/risk.go"
+    }
+  ],
+  "page": "/",
+  "height": 1100
+}

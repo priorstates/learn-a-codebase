@@ -1,0 +1,75 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "Code"
+    },
+    {
+      "do": "expect",
+      "text": "2,666 lines"
+    },
+    {
+      "do": "click",
+      "on": "memclob/orderbook.go"
+    },
+    {
+      "do": "expect",
+      "text": "616 lines"
+    },
+    {
+      "do": "click",
+      "on": "takerCrossesBook"
+    },
+    {
+      "do": "expect",
+      "text": "Does this taker overlap the other side?"
+    },
+    {
+      "do": "click",
+      "on": "Everything"
+    },
+    {
+      "do": "expect",
+      "text": "getSubaccountOrders"
+    },
+    {
+      "do": "click",
+      "on": "Workflow"
+    },
+    {
+      "do": "type",
+      "on": "Search the matching code…",
+      "value": "mustPerformTakerOrderMatching"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "lines found"
+    },
+    {
+      "do": "click",
+      "on": "memclob/memclob.go:1602"
+    },
+    {
+      "do": "expect",
+      "text": "The matching loop"
+    },
+    {
+      "do": "click",
+      "on": "Clear"
+    },
+    {
+      "do": "expect",
+      "text": "Settling one fill"
+    }
+  ],
+  "page": "/",
+  "dark": true
+}

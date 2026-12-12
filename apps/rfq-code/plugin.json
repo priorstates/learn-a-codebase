@@ -1,0 +1,16 @@
+{
+  "name": "RFQ Code",
+  "icon": "🤝",
+  "description": "How an RFQ trade works in 0x-protocol, step by step, with the code behind each step",
+  "entry": "index.html",
+  "version": 2,
+  "permissions": [
+    "python"
+  ],
+  "runs": [
+    "computer"
+  ],
+  "role": "viewer",
+  "wide": true,
+  "skill": "Read-only viewer of the RFQ (request for quote) code in the 0x-protocol repository: the Solidity contracts in contracts/zero-ex/contracts/src and the TypeScript tools in packages/protocol-utils/src. Two views, switched in the header: Guide and Code. Guide (lanes in js/guide.js, words in js/guide-<lang>.js, drawn by js/flow.js) explains an RFQ trade in four stages: the quote off-chain (order, hash, signature), the ways a fill reaches the chain, what the contract checks and how it settles, and cancelling plus the later OTC order; it has a worked example and every step has function chips that open the code. Code: js/map.js holds the steps (order and signature, filling, order state, cancelling, other ways in, OTC orders, tests), each with its files and key functions. main.py reads the files live from the repository: overview (line counts and outline per file), read_code (one file with its outline: contracts, functions, structs, events, classes, methods, describe blocks), search (text across the zero-ex contracts and protocol-utils). It never writes to the repository. kv keys: \"root\" (the repository folder the person typed; when unset, main.py finds it beside the space folder, in ~/code, ~/src, ~/projects or home, and the app asks for it when it cannot), \"last\" ({path, line} of the file last open), \"tests\" (\"1\" when search includes test files), \"view\" (\"guide\" or \"code\": the view last chosen; Guide when unset), \"widths\" ({left, right}: the side panels' widths in px, set by dragging the separators in js/split.js)."
+}

@@ -1,0 +1,52 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "Funding"
+    },
+    {
+      "do": "expect",
+      "text": "How funding payments work"
+    },
+    {
+      "do": "expect",
+      "text": "+12% (capped)"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "click",
+      "on": "GetFundingIndexDelta"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/perpetuals/funding/funding.go"
+    },
+    {
+      "do": "click",
+      "on": "Funding"
+    },
+    {
+      "do": "click",
+      "on": "getImpactPriceSubticks"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/clob/memclob/memclob.go"
+    },
+    {
+      "do": "click",
+      "on": "Funding"
+    },
+    {
+      "do": "click",
+      "on": "GetSettlementPpmWithPerpetual"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/perpetuals/lib/lib.go"
+    }
+  ],
+  "page": "/"
+}

@@ -1,0 +1,51 @@
+{
+  "steps": [
+    {
+      "do": "click",
+      "on": "Insurance fund"
+    },
+    {
+      "do": "expect",
+      "text": "How the insurance fund works"
+    },
+    {
+      "do": "expect",
+      "text": "the fund has only 196"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "click",
+      "on": "TransferInsuranceFundPayments"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/subaccounts/keeper/transfer.go"
+    },
+    {
+      "do": "click",
+      "on": "Insurance fund"
+    },
+    {
+      "do": "click",
+      "on": "GetInsuranceFundName"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/perpetuals/keeper/perpetual.go"
+    },
+    {
+      "do": "click",
+      "on": "Insurance fund"
+    },
+    {
+      "do": "click",
+      "on": "transitionToFinalSettlement"
+    },
+    {
+      "do": "expect",
+      "text": "protocol/x/clob/keeper/final_settlement.go"
+    }
+  ]
+}

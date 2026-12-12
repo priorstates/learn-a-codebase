@@ -1,0 +1,16 @@
+{
+  "repos": [
+    {
+      "id": "",
+      "remote": "https://github.com/dydxprotocol/v4-chain.git",
+      "at": "../v4-chain",
+      "commands": []
+    },
+    {
+      "id": "0x-protocol",
+      "remote": "https://github.com/0xProject/protocol.git",
+      "at": "../0x-protocol",
+      "commands": []
+    }
+  ]
+}

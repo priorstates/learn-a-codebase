@@ -1,0 +1,41 @@
+{
+  "steps": [
+    {
+      "do": "expect",
+      "text": "How a trade happens"
+    },
+    {
+      "do": "shot"
+    },
+    {
+      "do": "click",
+      "on": "mustPerformTakerOrderMatching"
+    },
+    {
+      "do": "expect",
+      "text": "walks the best levels on the other side"
+    },
+    {
+      "do": "expect",
+      "text": "2,666 lines"
+    },
+    {
+      "do": "click",
+      "on": "Workflow"
+    },
+    {
+      "do": "expect",
+      "text": "The book is rebuilt"
+    },
+    {
+      "do": "click",
+      "on": "persistMatchedOrders"
+    },
+    {
+      "do": "expect",
+      "text": "862 lines"
+    }
+  ],
+  "page": "/",
+  "dark": true
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Match Engine Code",
+  "icon": "⚙️",
+  "description": "The matching engine's code, in the order a trade passes through it",
+  "entry": "index.html",
+  "version": 8,
+  "permissions": [
+    "python"
+  ],
+  "runs": [
+    "computer"
+  ],
+  "role": "viewer",
+  "wide": true,
+  "skill": "Read-only viewer of the matching engine code in the v4-chain repository (protocol/x/clob). js/map.js holds the steps (order comes in, matching, the book, operations queue, block processing, settling a fill, liquidations), each with its files and key functions. main.py reads the files live from the repository: overview (line counts and functions per file), read_code (one file with its outline), search (text across x/clob). It never writes to the repository. Six views, switched in the header: Workflow, Margin, Liquidation, Insurance fund, Funding and Code. Funding (lanes in js/funding.js, words in js/funding-<lang>.js, drawn by js/flow.js; kv view \"funding\") explains funding payments: the premium vote the proposer measures each block from its book and the index price, the minute's sample (median of votes), the hourly rate (average of samples plus default funding, clamped) added to the perpetual's funding index, and the lazy settlement into an account's USDC balance in x/subaccounts. Insurance fund (lanes in js/fund.js, words in js/fund-<lang>.js, drawn by js/flow.js; kv view \"fund\") explains the fund as a module account (shared for cross markets, one per isolated market), the fee or payout of each liquidation fill against the bankruptcy price, the transfer with the collateral pool, and what happens when it cannot pay or a market closes. Liquidation (lanes in js/liquidation.js, words in js/liquidation-<lang>.js, drawn by js/flow.js) explains finding liquidatable accounts (the liquidation daemon, PrepareCheckState), building the order (position, size limits, bankruptcy and fillable price), matching it with the insurance fund fee or payout, and the block with deleveraging; worked example uses the chain's default liquidations config. Margin (lanes in js/margin.js, words in js/margin-<lang>.js, drawn by js/flow.js like Workflow) explains how an account's margin is checked: net collateral, initial and maintenance margin, a worked example, the check in x/subaccounts step by step, how the numbers come from x/perpetuals and lib/margin, and what a failed check leads to; its function chips open files outside x/clob too. Workflow (js/flow.js: four stages — an order arrives, a block is proposed, the block is executed, the book is rebuilt — each step with function chips that open the code; its words per language in js/flow-<lang>.js) and Code. kv keys: \"root\" (the repository folder the person typed; when unset, main.py finds it beside the space folder, in ~/code, ~/src, ~/projects or home, and the app asks for it when it cannot), \"last\" ({path, line} of the file last open), \"tests\" (\"1\" when search includes test files), \"view\" (\"flow\", \"margin\", \"liq\", \"fund\", \"funding\" or \"code\": the view last chosen; Workflow when unset), \"widths\" ({left, right}: the side panels' widths in px, set by dragging the separators in js/split.js)."
+}

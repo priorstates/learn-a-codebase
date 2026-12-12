@@ -1,0 +1,79 @@
+{
+  "steps": [
+    {
+      "do": "expect",
+      "text": "How an RFQ trade works"
+    },
+    {
+      "do": "expect",
+      "text": "Only 0.6 was left"
+    },
+    {
+      "do": "click",
+      "on": "_settleOrder"
+    },
+    {
+      "do": "expect",
+      "text": "Works out the amounts, records the fill and moves both tokens"
+    },
+    {
+      "do": "expect",
+      "text": "521 lines"
+    },
+    {
+      "do": "click",
+      "on": "Guide"
+    },
+    {
+      "do": "click",
+      "on": "OrderBase.getHash"
+    },
+    {
+      "do": "expect",
+      "text": "The order hash, as the contract computes it"
+    },
+    {
+      "do": "click",
+      "on": "Everything"
+    },
+    {
+      "do": "expect",
+      "text": "willExpire"
+    },
+    {
+      "do": "type",
+      "on": "Search the contracts…",
+      "value": "OrderNotFillableByOriginError"
+    },
+    {
+      "do": "key",
+      "value": "Enter"
+    },
+    {
+      "do": "wait",
+      "value": "1"
+    },
+    {
+      "do": "expect",
+      "text": "lines found"
+    },
+    {
+      "do": "click",
+      "on": "features/OtcOrdersFeature.sol:349"
+    },
+    {
+      "do": "expect",
+      "text": "Fillable, right taker, right origin, signed by the maker"
+    },
+    {
+      "do": "click",
+      "on": "Clear"
+    },
+    {
+      "do": "expect",
+      "text": "What the chain knows"
+    }
+  ],
+  "page": "/",
+  "dark": true
+}
