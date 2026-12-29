@@ -1,6 +1,6 @@
 # Learn a new codebase with your AI
 
-A space for [PriorStates Studio](https://priorstates.com/hub.html), the workspace you install to build, run and
+A space for [PriorStates Studio](https://priorstates.com/hub.html), the workbench you install to build, run and
 improve software with your own AI. Open it in Studio and you get two reader apps that walk you through real exchange
 code, made by asking an AI one question at a time:
 
